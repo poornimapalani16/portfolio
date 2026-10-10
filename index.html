@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poornima P | AI/ML & Generative AI Portfolio</title>
+<meta name="description" content="Poornima P, Computer Science Engineering student building practical AI applications with RAG, multi-agent workflows and deep learning.">
+<meta property="og:title" content="Poornima P | AI/ML Portfolio">
+<meta property="og:description" content="CSE student building RAG, multi-agent and deep learning projects.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2e2140;--muted:#5d5370;--bg:#fbf8fc;--lav:#c9b8f0;--pink:#f3c4d6;--peri:#b7c6f5;--card:rgba(255,255,255,.62);--line:rgba(160,140,200,.28);--acc:#7a5cc4;--r:20px}
+@media(prefers-color-scheme:dark){:root:not([data-x]){--ink:#2e2140}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-2;background:radial-gradient(40% 40% at 20% 20%,var(--lav),transparent),radial-gradient(35% 35% at 80% 30%,var(--pink),transparent),radial-gradient(40% 40% at 50% 85%,var(--peri),transparent);opacity:.55;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(3%,-3%,0) scale(1.08)}}
+a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+section{padding:84px 0}
+h2{font-size:clamp(1.7rem,3vw,2.2rem);margin-bottom:28px;letter-spacing:-.02em}
+h2 small{display:block;font-size:.8rem;color:var(--acc);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(110,80,170,.08);padding:26px;transition:transform .35s,border-color .35s,box-shadow .35s}
+.glass.hov:hover{transform:translateY(-6px);border-color:var(--acc);box-shadow:0 18px 40px rgba(110,80,170,.16)}
+nav{position:sticky;top:0;z-index:50;background:rgba(251,248,252,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:700;text-decoration:none}
+#links{display:flex;gap:4px;list-style:none;padding:0}
+#links a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:.92rem;color:var(--muted);transition:.25s}
+#links a:hover,#links a.on{background:rgba(160,130,220,.18);color:var(--ink)}
+#burger{display:none;background:none;border:1px solid var(--line);border-radius:12px;padding:8px 12px;font:inherit;cursor:pointer}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:rgba(255,255,255,.7);cursor:pointer;font-family:inherit;color:var(--ink);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(110,80,170,.18)}
+.btn.p{background:linear-gradient(120deg,#8b6fd1,#c58bb5);color:#fff;border:0}
+.hero{min-height:88vh;display:flex;align-items:center;position:relative}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.03em;margin:8px 0 14px}
+.hero h1 span{background:linear-gradient(110deg,#7a5cc4,#d27aa5,#6f8de0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:var(--acc);font-weight:600}
+.hero p.lead{max-width:560px;color:var(--muted);font-size:1.08rem}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.7;animation:float 9s ease-in-out infinite;z-index:-1}
+.o1{width:220px;height:220px;right:8%;top:14%;background:linear-gradient(135deg,var(--lav),var(--pink))}
+.o2{width:120px;height:120px;right:26%;bottom:12%;background:linear-gradient(135deg,var(--peri),var(--lav));animation-delay:-3s}
+.o3{width:70px;height:70px;right:4%;bottom:26%;background:var(--pink);animation-delay:-6s}
+@keyframes float{50%{transform:translateY(-22px)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{font-size:.82rem;padding:5px 12px;border-radius:999px;background:rgba(160,130,220,.14);border:1px solid var(--line);color:var(--ink)}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.glass h3{font-size:1.1rem;margin-bottom:6px}
+.glass p,.glass li{color:var(--muted);font-size:.96rem}
+.glass ul{padding-left:18px;margin-top:8px}
+.meta{font-size:.85rem;color:var(--acc);font-weight:600}
+.tag{font-size:.78rem;color:var(--muted)}
+.na{font-size:.85rem;color:var(--muted);font-style:italic}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease;transition-delay:calc(var(--i,0)*90ms)}
+.rv.in{opacity:1;transform:none}
+.hero .rv{animation:up .9s both;opacity:1;transform:none;animation-delay:calc(var(--i,0)*120ms)}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+form{display:grid;gap:14px}
+label{font-size:.88rem;font-weight:600}
+input,textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.85);font:inherit;color:var(--ink);margin-top:4px}
+input:focus,textarea:focus,.btn:focus-visible,a:focus-visible,#burger:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.err{color:#b3365a;font-size:.82rem;min-height:1em;display:block}
+#status{font-size:.92rem;font-weight:600}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:.88rem}
+@media(max-width:780px){
+#burger{display:block}
+#links{position:absolute;left:12px;right:12px;top:70px;flex-direction:column;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:var(--r);padding:10px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:.3s}
+#links.open{opacity:1;visibility:visible;transform:none}
+.orb{opacity:.4}.o1{width:140px;height:140px}
+section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+<a class="logo" href="#home">Poornima P</a>
+<button id="burger" aria-expanded="false" aria-controls="links">Menu</button>
+<ul id="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li>
+</ul></div></nav>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="orb o3" aria-hidden="true"></div>
+<p class="role rv" style="--i:0">Computer Science Engineering Student</p>
+<h1 class="rv" style="--i:1">Hi, I'm <span>Poornima P</span></h1>
+<p class="lead rv" style="--i:2">I build practical applications with AI/ML, Generative AI, Retrieval-Augmented Generation and multi-agent workflows.</p>
+<div class="row rv" style="--i:3">
+<a class="btn p" href="#projects">Explore My Projects</a>
+<a class="btn" href="#contact">Get in Touch</a>
+</div>
+<div class="row rv" style="--i:4;margin-top:16px">
+<a class="chip" href="https://github.com/poornimapalani16" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="chip" href="https://www.linkedin.com/in/poornima-p-180527340/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2 class="rv"><small>About</small>Building useful things with AI</h2>
+<div class="glass rv" style="max-width:780px">
+<p>I'm a B.E. Computer Science and Engineering student at Sri Sairam Engineering College, Chennai (expected graduation 2028, CGPA 9.2/10). I enjoy combining software development with AI capabilities, and my projects span RAG applications, multi-agent research workflows and deep learning image classification. I work mostly in Python, with React for interfaces, and I'm always learning emerging tools to turn ideas into working applications.</p>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<h2 class="rv"><small>Skills</small>Technical toolkit</h2>
+<div class="grid g3">
+<div class="glass hov rv" style="--i:0"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">C</span></div></div>
+<div class="glass hov rv" style="--i:1"><h3>Machine Learning &amp; Deep Learning</h3><div class="chips"><span class="chip">ML Fundamentals</span><span class="chip">Deep Learning Fundamentals</span><span class="chip">Transfer Learning</span></div></div>
+<div class="glass hov rv" style="--i:2"><h3>Generative AI &amp; RAG</h3><div class="chips"><span class="chip">RAG</span><span class="chip">Embeddings</span><span class="chip">Vector Search</span><span class="chip">LLM API Integration</span></div></div>
+<div class="glass hov rv" style="--i:3"><h3>Frameworks &amp; Libraries</h3><div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span></div></div>
+<div class="glass hov rv" style="--i:4"><h3>Web Development</h3><div class="chips"><span class="chip">React</span><span class="chip">JavaScript</span></div></div>
+<div class="glass hov rv" style="--i:5"><h3>Databases &amp; Tools</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Vector Databases</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span></div></div>
+<div class="glass hov rv" style="--i:6"><h3>Core Computer Science</h3><div class="chips"><span class="chip">Data Structures &amp; Algorithms</span><span class="chip">OOP</span><span class="chip">DBMS</span></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2 class="rv"><small>Projects</small>Featured work</h2>
+<div class="grid g3">
+<article class="glass hov rv" style="--i:0"><p class="meta">Multi-agent AI</p><h3>RAGOps: Evidence-Driven Multi-Agent Research Assistant</h3>
+<p>A research-oriented multi-agent application built with Python, LangChain and LangGraph, exploring task planning, agent workflow orchestration, LLM API integration and vector-database-supported retrieval.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">Vector DB</span></div>
+<div class="row"><a class="btn p" href="https://rag-b7dr3k31n-poornimapalani16-6966s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">View Project</a></div></article>
+<article class="glass hov rv" style="--i:1"><p class="meta">RAG Q&amp;A</p><h3>College AI Assistant</h3>
+<p>An AI-powered college assistant that answers user queries with retrieval-augmented question answering, with a conversational frontend integrated with a backend service for context-aware responses.</p>
+<div class="chips"><span class="chip">RAG</span><span class="chip">Conversational UI</span><span class="chip">Backend API</span></div>
+<div class="row"><a class="btn p" href="https://college-ai-assistant-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a></div></article>
+<article class="glass hov rv" style="--i:2"><p class="meta">Deep learning</p><h3>Fruit Freshness Analysis</h3>
+<p>An image-classification project built in Google Colab that classifies fruit images across six classes using deep learning and transfer-learning concepts, reaching approximately 93.29% test accuracy.</p>
+<div class="chips"><span class="chip">Python</span><span class="chip">Google Colab</span><span class="chip">Transfer Learning</span></div>
+<p class="na" style="margin-top:16px">Experiment notebook; no public demo or repository.</p></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="rv"><small>Experience</small>Internship</h2>
+<div class="glass rv" style="max-width:780px"><p class="meta">Online · 30 days</p><h3>AI/ML Intern, NeuralTransformers.ai Private Limited</h3>
+<ul><li>Gained practical exposure to machine learning, deep learning and Generative AI concepts.</li>
+<li>Worked on an embeddable RAG-based chatbot intended for integration into websites and mobile applications.</li>
+<li>Explored document-based question answering, retrieval workflows and language-model integration.</li></ul></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+<h2 class="rv"><small>Certifications</small>Courses completed</h2>
+<div class="grid g2">
+<div class="glass hov rv" style="--i:0"><h3>Machine Learning with Python</h3><p>IBM / Coursera</p></div>
+<div class="glass hov rv" style="--i:1"><h3>Deep Learning and Neural Networks with Keras</h3><p>IBM / Coursera</p></div>
+<div class="glass hov rv" style="--i:2"><h3>Deep Learning with Keras and TensorFlow</h3><p>IBM / Coursera</p></div>
+<div class="glass hov rv" style="--i:3"><h3>Project Assessment, Monitoring and Evaluation</h3><p>IEEE</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap">
+<h2 class="rv"><small>Contact</small>Let's connect</h2>
+<div class="grid g2">
+<div class="glass rv"><h3>Reach me directly</h3>
+<p style="margin:8px 0 16px">Open to opportunities to apply AI/ML and Generative AI skills to practical software projects.</p>
+<div class="row" style="margin-top:0"><a class="btn p" href="mailto:poornimapalani16@gmail.com">Email me</a><button class="btn" id="copy" type="button">Copy email</button></div>
+<p id="copied" role="status" style="margin-top:10px;font-weight:600;color:var(--acc);min-height:1.5em"></p>
+<div class="row" style="margin-top:6px"><a class="chip" href="https://www.linkedin.com/in/poornima-p-180527340/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="chip" href="https://github.com/poornimapalani16/" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+<div class="glass rv" style="--i:1"><form id="f" novalidate>
+<div><label for="n">Name</label><input id="n" required autocomplete="name"><span class="err" id="e-n"></span></div>
+<div><label for="m">Email</label><input id="m" type="email" required autocomplete="email"><span class="err" id="e-m"></span></div>
+<div><label for="s">Subject</label><input id="s" required><span class="err" id="e-s"></span></div>
+<div><label for="g">Message</label><textarea id="g" rows="4" required></textarea><span class="err" id="e-g"></span></div>
+<button class="btn p" type="submit">Send message</button>
+<p id="status" role="status"></p></form></div>
+</div></div></section>
+</main>
+<footer>© <span id="y"></span> Poornima P</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+$('#y').textContent=new Date().getFullYear();
+// mobile menu
+const b=$('#burger'),l=$('#links');
+b.onclick=()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+l.querySelectorAll('a').forEach(a=>a.onclick=()=>{l.classList.remove('open');b.setAttribute('aria-expanded',false)});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// active section
+const links=[...l.querySelectorAll('a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('main section').forEach(s=>so.observe(s));
+// copy email
+$('#copy').onclick=async()=>{const t=$('#copied');try{await navigator.clipboard.writeText('poornimapalani16@gmail.com');t.textContent='Email copied!'}catch{t.textContent='Copy failed. Please copy: poornimapalani16@gmail.com'}setTimeout(()=>t.textContent='',3000)};
+// form: validates, then opens the visitor's email app (no backend configured)
+$('#f').onsubmit=e=>{e.preventDefault();
+const v={n:$('#n').value.trim(),m:$('#m').value.trim(),s:$('#s').value.trim(),g:$('#g').value.trim()};
+const msg={n:'Please enter your name.',m:'Please enter a valid email.',s:'Please add a subject.',g:'Please write a message.'};
+let ok=true;
+for(const k in v){const bad=!v[k]||(k==='m'&&!/^\S+@\S+\.\S+$/.test(v[k]));$('#e-'+k).textContent=bad?msg[k]:'';if(bad)ok=false}
+const st=$('#status');
+if(!ok){st.style.color='#b3365a';st.textContent='Please fix the highlighted fields.';return}
+st.style.color='var(--acc)';st.textContent='Opening your email app to send this message…';
+location.href='mailto:poornimapalani16@gmail.com?subject='+encodeURIComponent(v.s)+'&body='+encodeURIComponent(v.g+'\n\nFrom: '+v.n+' ('+v.m+')');
+};
+</script>
+</body>
+</html>
