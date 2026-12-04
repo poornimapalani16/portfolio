@@ -77,6 +77,13 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:.88rem}
 section{padding:60px 0}
 }
 @media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+.pc{display:flex;flex-direction:column}
+.pc .row{margin-top:auto;padding-top:18px}
+.pc h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);margin-top:14px}
+.pc ul{margin-top:6px;font-size:.92rem}
+.pc .chips{margin-top:14px}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+.btn.sm{padding:9px 16px;font-size:.88rem}
 </style>
 </head>
 <body>
@@ -113,30 +120,18 @@ section{padding:60px 0}
 <h2 class="rv"><small>Skills</small>Technical toolkit</h2>
 <div class="grid g3">
 <div class="glass hov rv" style="--i:0"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">C</span></div></div>
-<div class="glass hov rv" style="--i:1"><h3>Machine Learning &amp; Deep Learning</h3><div class="chips"><span class="chip">ML Fundamentals</span><span class="chip">Deep Learning Fundamentals</span><span class="chip">Transfer Learning</span></div></div>
+<div class="glass hov rv" style="--i:1"><h3>Machine Learning &amp; Deep Learning</h3><div class="chips"><span class="chip">ML Fundamentals</span><span class="chip">Deep Learning Fundamentals</span></div></div>
 <div class="glass hov rv" style="--i:2"><h3>Generative AI &amp; RAG</h3><div class="chips"><span class="chip">RAG</span><span class="chip">Embeddings</span><span class="chip">Vector Search</span><span class="chip">LLM API Integration</span></div></div>
-<div class="glass hov rv" style="--i:3"><h3>Frameworks &amp; Libraries</h3><div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span></div></div>
+<div class="glass hov rv" style="--i:3"><h3>Frameworks &amp; Libraries</h3><div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">Keras</span><span class="chip">TensorFlow</span><span class="chip">Scikit-learn</span><span class="chip">FastAPI</span></div></div>
 <div class="glass hov rv" style="--i:4"><h3>Web Development</h3><div class="chips"><span class="chip">React</span><span class="chip">JavaScript</span></div></div>
-<div class="glass hov rv" style="--i:5"><h3>Databases &amp; Tools</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Vector Databases</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span></div></div>
+<div class="glass hov rv" style="--i:5"><h3>Databases &amp; Tools</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Vector Databases</span><span class="chip">ChromaDB</span><span class="chip">SQLite</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span></div></div>
 <div class="glass hov rv" style="--i:6"><h3>Core Computer Science</h3><div class="chips"><span class="chip">Data Structures &amp; Algorithms</span><span class="chip">OOP</span><span class="chip">DBMS</span></div></div>
 </div></div></section>
 
 <section id="projects"><div class="wrap">
-<h2 class="rv"><small>Projects</small>Featured work</h2>
-<div class="grid g3">
-<article class="glass hov rv" style="--i:0"><p class="meta">Multi-agent AI</p><h3>RAGOps: Evidence-Driven Multi-Agent Research Assistant</h3>
-<p>A research-oriented multi-agent application built with Python, LangChain and LangGraph, exploring task planning, agent workflow orchestration, LLM API integration and vector-database-supported retrieval.</p>
-<div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">Vector DB</span></div>
-<div class="row"><a class="btn p" href="https://rag-b7dr3k31n-poornimapalani16-6966s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">View Project</a></div></article>
-<article class="glass hov rv" style="--i:1"><p class="meta">RAG Q&amp;A</p><h3>College AI Assistant</h3>
-<p>An AI-powered college assistant that answers user queries with retrieval-augmented question answering, with a conversational frontend integrated with a backend service for context-aware responses.</p>
-<div class="chips"><span class="chip">RAG</span><span class="chip">Conversational UI</span><span class="chip">Backend API</span></div>
-<div class="row"><a class="btn p" href="https://college-ai-assistant-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo</a></div></article>
-<article class="glass hov rv" style="--i:2"><p class="meta">Deep learning</p><h3>Fruit Freshness Analysis</h3>
-<p>An image-classification project built in Google Colab that classifies fruit images across six classes using deep learning and transfer-learning concepts, reaching approximately 93.29% test accuracy.</p>
-<div class="chips"><span class="chip">Python</span><span class="chip">Google Colab</span><span class="chip">Transfer Learning</span></div>
-<p class="na" style="margin-top:16px">Experiment notebook; no public demo or repository.</p></article>
-</div></div></section>
+<h2 class="rv"><small>Projects</small>Selected work</h2>
+<div class="grid g3" id="pg"></div>
+</div></section>
 
 <section id="experience"><div class="wrap">
 <h2 class="rv"><small>Experience</small>Internship</h2>
@@ -168,7 +163,7 @@ section{padding:60px 0}
 <div><label for="m">Email</label><input id="m" type="email" required autocomplete="email"><span class="err" id="e-m"></span></div>
 <div><label for="s">Subject</label><input id="s" required><span class="err" id="e-s"></span></div>
 <div><label for="g">Message</label><textarea id="g" rows="4" required></textarea><span class="err" id="e-g"></span></div>
-<button class="btn p" type="submit">Send message</button>
+<button class="btn p" id="send" type="submit">Send message</button>
 <p id="status" role="status"></p></form></div>
 </div></div></section>
 </main>
@@ -178,6 +173,23 @@ section{padding:60px 0}
 const $=s=>document.querySelector(s);
 $('#y').textContent=new Date().getFullYear();
 // mobile menu
+const P=[
+{t:"RAGOps: Evidence-Driven Multi-Agent Research Assistant",c:"Multi-agent AI · RAG",d:"An AI-powered research assistant that uses a multi-agent workflow to research topics, retrieve supporting information, verify claims, and generate structured reports with evidence and source references.",f:["Planner, Researcher, Verifier and Synthesizer agents","Document upload and knowledge retrieval (RAG)","Web research integration","Evidence-backed reports with structured claims and sources","Report download"],k:["React","Vite","FastAPI","Python","LangGraph","Groq API","Tavily","ChromaDB","RAG"],demo:"https://rag-b7dr3k31n-poornimapalani16-6966s-projects.vercel.app/",gh:"https://github.com/poornimapalani16/",ghl:"GitHub Profile"},
+{t:"College AI Assistant",c:"RAG chatbot",d:"A Retrieval-Augmented Generation chatbot designed to answer questions using uploaded institutional documents and a knowledge base.",f:["Document-based question answering","PDF, DOCX, TXT and other document ingestion","Context-aware responses","Chatbot interface for institutional information"],k:["Python","LangChain","LangGraph","FastAPI","React","JavaScript","ChromaDB / FAISS","LLM APIs"],demo:"https://college-ai-assistant-frontend.onrender.com/",gh:"https://github.com/poornimapalani16/college-ai-assistant"},
+{t:"AI Review Bot",c:"AI document review",d:"An AI-powered document review application that analyzes submitted content across multiple quality criteria, identifies issues, provides structured feedback, and suggests actionable corrections.",f:["Multi-criteria evaluation: clarity, completeness, content quality","Issue identification with severity-based feedback","Step-by-step correction suggestions","Structured review checklist and final feedback"],k:["React","Vite","JavaScript","CSS","Gemini API","Groq API","Vercel"],demo:"https://ai-review-sysstem-for-domain.vercel.app/",gh:"https://github.com/poornimapalani16/ai-review-sysstem-for-domain"},
+{t:"DataMind AI",c:"Natural language to SQL",d:"An AI-powered database assistant that translates natural-language questions into SQL queries, validates them, interacts with a database, and explains the results.",f:["Natural-language-to-SQL generation","Query validation","Database interaction","Query explanations and data visualization"],k:["Python","FastAPI","React","Gemini API","SQLite","SQLAlchemy"],gh:"https://github.com/poornimapalani16/sairam-hackathon-tech-to-lead"},
+{t:"Sankalp: Unified Scholarship Companion for Tribal Students",c:"Social impact · Hackathon prototype",d:"A mobile-first scholarship companion for Scheduled Tribe students in India, making scholarship discovery, eligibility and application tracking more accessible despite language and connectivity barriers.",f:["Rule-based scholarship eligibility checker","Multilingual support: English, Tamil, sample tribal dialect","Six-stage application status timeline","Ask Sankalp: Gemini-powered voice assistant","Offline-oriented local caching"],n:"Prototype with demo data. Official portal, Aadhaar and DigiLocker integrations are future scope.",k:["Flutter","Dart","Python","FastAPI","Node.js","PostgreSQL","SQLite","Gemini API"],gh:"https://github.com/poornimapalani16/sankalp"},
+{t:"Fruit Freshness Analyzer",c:"Deep learning · Image classification",d:"A deep-learning image classification application that analyzes fruit images and predicts freshness-related categories.",f:["Six classification categories","Trained deep learning model","Image upload and prediction interface","Reported test accuracy of approximately 93.29%"],k:["Python","Deep Learning","CNN","Keras","TensorFlow","Google Colab"],gh:"https://github.com/poornimapalani16/fruit_analyzer"},
+{t:"Customer Churn Prediction",c:"Machine learning · Classification",d:"A machine-learning project that analyzes customer data and predicts potential customer churn using classification techniques.",f:[],k:["Python","Pandas","NumPy","Scikit-learn","Classification"],gh:"https://github.com/poornimapalani16/customer_churn_prediction"},
+{t:"House Price Prediction",c:"Machine learning · Regression",d:"A machine-learning regression project that predicts house prices based on relevant input features.",f:[],k:["Python","Pandas","NumPy","Scikit-learn","Regression"]}
+];
+const esc=x=>x.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$('#pg').innerHTML=P.map((p,i)=>{const L='target="_blank" rel="noopener noreferrer"';
+const b=(p.demo?`<a class="btn p sm" href="${p.demo}" ${L}>Live Demo</a>`:'')+(p.gh?`<a class="btn sm" href="${p.gh}" ${L}>${p.ghl||'GitHub Repository'}</a>`:'');
+return `<article class="glass hov pc rv" style="--i:${i%3}"><p class="meta">${esc(p.c)}</p><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p>`+
+(p.f.length?`<h4>Key features</h4><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+
+(p.n?`<p class="na" style="margin-top:12px">${esc(p.n)}</p>`:'')+
+`<div class="chips">${p.k.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>`+(b?`<div class="row">${b}</div>`:'')+`</article>`}).join('');
 const b=$('#burger'),l=$('#links');
 b.onclick=()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)};
 l.querySelectorAll('a').forEach(a=>a.onclick=()=>{l.classList.remove('open');b.setAttribute('aria-expanded',false)});
@@ -190,17 +202,25 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.f
 document.querySelectorAll('main section').forEach(s=>so.observe(s));
 // copy email
 $('#copy').onclick=async()=>{const t=$('#copied');try{await navigator.clipboard.writeText('poornimapalani16@gmail.com');t.textContent='Email copied!'}catch{t.textContent='Copy failed. Please copy: poornimapalani16@gmail.com'}setTimeout(()=>t.textContent='',3000)};
-// form: validates, then opens the visitor's email app (no backend configured)
-$('#f').onsubmit=e=>{e.preventDefault();
+// contact form (EmailJS REST API; the public key is designed to be client-side)
+const EJS={service:'YOUR_SERVICE_ID',template:'YOUR_TEMPLATE_ID',key:'YOUR_PUBLIC_KEY'};
+const ready=!Object.values(EJS).some(v=>v.startsWith('YOUR_'));
+let busy=false;
+$('#f').onsubmit=async e=>{e.preventDefault();if(busy)return;
 const v={n:$('#n').value.trim(),m:$('#m').value.trim(),s:$('#s').value.trim(),g:$('#g').value.trim()};
 const msg={n:'Please enter your name.',m:'Please enter a valid email.',s:'Please add a subject.',g:'Please write a message.'};
 let ok=true;
 for(const k in v){const bad=!v[k]||(k==='m'&&!/^\S+@\S+\.\S+$/.test(v[k]));$('#e-'+k).textContent=bad?msg[k]:'';if(bad)ok=false}
-const st=$('#status');
+const st=$('#status'),btn=$('#send');
 if(!ok){st.style.color='#b3365a';st.textContent='Please fix the highlighted fields.';return}
-st.style.color='var(--acc)';st.textContent='Opening your email app to send this message…';
-location.href='mailto:poornimapalani16@gmail.com?subject='+encodeURIComponent(v.s)+'&body='+encodeURIComponent(v.g+'\n\nFrom: '+v.n+' ('+v.m+')');
-};
+if(!ready){st.style.color='var(--acc)';st.textContent='Direct sending is not configured yet, so your email app is opening instead.';
+location.href='mailto:poornimapalani16@gmail.com?subject='+encodeURIComponent(v.s)+'&body='+encodeURIComponent(v.g+'\n\nFrom: '+v.n+' ('+v.m+')');return}
+busy=true;btn.disabled=true;btn.textContent='Sending…';st.style.color='var(--muted)';st.textContent='';
+try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:EJS.service,template_id:EJS.template,user_id:EJS.key,template_params:{from_name:v.n,from_email:v.m,reply_to:v.m,subject:v.s,message:v.g}})});
+if(!r.ok)throw new Error(await r.text());
+st.style.color='#2f7d5b';st.textContent='Thank you! Your message was sent.';$('#f').reset()}
+catch(err){st.style.color='#b3365a';st.textContent='Sorry, the message could not be sent. Please email me directly at poornimapalani16@gmail.com.'}
+finally{busy=false;btn.disabled=false;btn.textContent='Send message'}};
 </script>
 </body>
 </html>
